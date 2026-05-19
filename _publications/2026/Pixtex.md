@@ -14,13 +14,13 @@ abstract: >-
 cover:          /assets/images/publications/pixtex.jpg
 authors:
   - Yuqing Zhang
-  - Yuan-Chen Guo
+  - Yan-Pei Cao
   - Hao Xu
   - Yiqian Wu
   - Sirui Lin
   - Yuqing Wang
   - Ding Liang
-  - Yan-Pei Cao
-  - Xiaogang Jin
+  - Yuan-Chen Guo† 
+  - Xiaogang Jin† 
 links: 
 --- 
