@@ -23,4 +23,5 @@ authors:
   - Yuan-Chen Guo† 
   - Xiaogang Jin† 
 links: 
+  Video: https://www.youtube.com/watch?v=GFDOeS_vmuI
 --- 
