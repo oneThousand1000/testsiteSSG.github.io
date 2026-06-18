@@ -38,4 +38,7 @@ navbar_title: Home
         %}
         {% endif %}
     </div>
+	<div class="news-card-wrapper">
+		{% include widgets/news_card.html limit=site.data.display.homepage.num_news %}
+	</div>
 </div>
