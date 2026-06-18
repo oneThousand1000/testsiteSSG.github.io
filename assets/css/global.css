@@ -505,3 +505,7 @@ html[data-theme="dark"] .theme-slider::before {
     font-size: 0.75em;
     padding: 2px 8px;
 }
+
+.news-card-wrapper {
+    margin-top: 1.5rem;
+}
