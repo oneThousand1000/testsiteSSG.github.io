@@ -484,10 +484,25 @@ html[data-theme="dark"] .theme-slider::before {
 /* ============================================================
    NEWS CARD
    ============================================================ */
-.news-item {
+.news-content {
     font-size: 0.92em;
     line-height: 1.5;
 }
+
+.news-content .badge,
+.news-content .news-read-more {
+    margin-top: 3px !important;
+    margin-bottom: 0 !important;
+    vertical-align: middle;
+}
+
+/* Move badges to same line as text, reduce spacing */
+.news-item {
+    font-size: 0.92em;
+    line-height: 1.6;
+    row-gap: 0 !important;
+}
+   
 .news-content a {
     color: var(--color-accent) !important;
 }
