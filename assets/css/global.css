@@ -315,112 +315,95 @@ a.item_link {
    ============================================================ */
 
 html[data-theme="dark"] {
-    --color-page-bg:          #1a1a1a;
-    --color-text:             #e8e6e3;
-    --color-navbar-bg:        #1f1f1f;
-    --color-highlight-bg:     #2a3a2a;
-    --color-pub-title:        #b8c8b4;
-    --color-accent:           #7fa185;
-    --color-accent-hover:     #5ab87a;
-    --color-pub-item-link:    #90b070;
-    --color-link-card:        #aab8f8;
-    --pub-mobile-overlay:     rgba(30, 30, 30, 0.92);
+    --color-page-bg:            #1a1a1a;
+    --color-text:               #ffffff;
+    --color-navbar-bg:          #1f1f1f;
+    --color-highlight-bg:       #2a3a2a;
+    --color-pub-title:          #ffffff;
+    --color-accent:             #7fa185;
+    --color-accent-hover:       #5ab87a;
+    --color-pub-item-link:      #90b070;
+    --color-link-card:          #aab8f8;
+    --pub-mobile-overlay:       rgba(30, 30, 30, 0.92);
     --shadow-publication-cover: 0 2px 4px rgba(0, 0, 0, 0.4);
 }
 
-/* Smooth transitions on everything */
-*,
-*::before,
-*::after {
+/* Smooth transitions */
+body,
+.navbar,
+.card,
+.card-body,
+.card-header,
+.card-footer {
     transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
 }
 
-/* Body */
+/* ── Body background ── */
 html[data-theme="dark"] body {
     background-color: #1a1a1a !important;
-    color: #e8e6e3 !important;
 }
 
-/* All text elements */
-html[data-theme="dark"] *:not(a):not(.pub-badge):not(.theme-slider-icon):not(#theme-toggle) {
+/* ── White text on ALL elements ── */
+html[data-theme="dark"] body,
+html[data-theme="dark"] body * {
     color: #ffffff !important;
 }
 
-/* Exceptions — keep accent colors */
-html[data-theme="dark"] a,
-html[data-theme="dark"] .pub-badge,
-html[data-theme="dark"] .terminal-zju,
-html[data-theme="dark"] .terminal-cursor {
+/* ── Links keep accent green ── */
+html[data-theme="dark"] a {
     color: var(--color-accent) !important;
 }
 
-html[data-theme="dark"] .terminal-text,
-html[data-theme="dark"] .terminal-dim {
-    color: #ffffff !important;
+/* ── Terminal colors ── */
+html[data-theme="dark"] .terminal-zju {
+    color: var(--color-terminal-accent) !important;
+}
+html[data-theme="dark"] .terminal-cursor {
+    background-color: var(--color-terminal-accent) !important;
+    color: transparent !important;
 }
 
-html[data-theme="dark"] h1,
-html[data-theme="dark"] h2,
-html[data-theme="dark"] h3,
-html[data-theme="dark"] h4,
-html[data-theme="dark"] h5,
-html[data-theme="dark"] h6 {
-    color: #f0eeed !important;
-}
-
-/* Cards — ALL of them */
-html[data-theme="dark"] .card {
-    background-color: #242424 !important;
-    border-color: #3a3a3a !important;
-    color: #e8e6e3 !important;
-}
-
+/* ── Cards ── */
+html[data-theme="dark"] .card,
 html[data-theme="dark"] .card-body,
 html[data-theme="dark"] .card-header,
 html[data-theme="dark"] .card-footer {
     background-color: #242424 !important;
-    color: #e8e6e3 !important;
+    border-color: #3a3a3a !important;
 }
 
-/* Selected / highlighted publications */
+/* ── Selected publications ── */
 html[data-theme="dark"] .selected-publication {
     background-color: #2a3a2a !important;
 }
 
-/* Muted text */
-html[data-theme="dark"] .text-muted {
-    color: #9e9b97 !important;
-}
-
-/* Bio / profile text */
-html[data-theme="dark"] .text-profile-bio,
-html[data-theme="dark"] .text-profile-position {
-    color: #d0cec9 !important;
-}
-
-/* Sidebar */
-html[data-theme="dark"] .email-text {
-    color: #7fa185 !important;
-}
-
-/* Publication titles */
-html[data-theme="dark"] .pub-item-title {
-    color: #b8c8b4 !important;
-}
-
-/* Code */
+/* ── Code blocks ── */
 html[data-theme="dark"] code,
 html[data-theme="dark"] pre {
     background-color: #2a2a2a !important;
-    color: #e8e6e3 !important;
 }
 
-/* Borders / dividers */
+/* ── Borders ── */
 html[data-theme="dark"] hr,
 html[data-theme="dark"] .border,
 html[data-theme="dark"] .border-top,
 html[data-theme="dark"] .border-bottom {
     border-color: #3a3a3a !important;
+}
+
+/* ── Toggle switch: fully exempt from color overrides ── */
+html[data-theme="dark"] .theme-switch-wrapper *,
+html[data-theme="dark"] .theme-switch-wrapper *::before,
+html[data-theme="dark"] .theme-switch-wrapper *::after {
+    color: unset !important;
+    background-color: unset !important;
+    transition: none !important;
+}
+html[data-theme="dark"] .theme-slider {
+    background-color: #4a5568 !important;
+}
+html[data-theme="dark"] .theme-slider::before {
+    background-color: #ffffff !important;
 }
 
 /* ============================================================
@@ -454,7 +437,7 @@ html[data-theme="dark"] .border-bottom {
     inset: 0;
     background-color: #c8d0c9;
     border-radius: 28px;
-    transition: background-color 0.3s ease;
+    transition: background-color 0.3s ease !important;
     display: flex;
     align-items: center;
 }
@@ -467,12 +450,13 @@ html[data-theme="dark"] .border-bottom {
     content: '';
     position: absolute;
     left: 3px;
+    top: 3px;
     width: 22px;
     height: 22px;
     background-color: #ffffff;
     border-radius: 50%;
-    transition: transform 0.3s ease;
-    box-shadow: 0 1px 4px rgba(0,0,0,0.25);
+    transition: transform 0.3s ease !important;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
 }
 
 .theme-switch input:checked + .theme-slider::before {
@@ -483,7 +467,7 @@ html[data-theme="dark"] .border-bottom {
     position: absolute;
     font-size: 13px;
     left: 5px;
-    transition: left 0.3s ease, opacity 0.3s ease;
+    transition: left 0.3s ease !important;
     line-height: 1;
     pointer-events: none;
     z-index: 1;
