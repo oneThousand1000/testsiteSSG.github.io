@@ -19,6 +19,11 @@
     --shadow-publication-cover: 0 2px 4px rgba(0, 0, 0, 0.1);
     --shadow-pub-badge: 0 1px 3px rgba(0, 0, 0, 0.2);
     --pub-mobile-overlay: rgba(255, 255, 255, 0.9);
+    --color-news-read-more-bg: #38b2ac;
+    --color-news-read-more-text: #ffffff;
+    --color-news-badge-spotlight: #f59e0b;
+    --color-news-badge-oral: #7fa185;
+    --color-news-badge-internship: #8b5cf6;
 }
 
 /* Publications page: year sidebar (scrollspy). */
@@ -306,17 +311,23 @@ a.item_link {
    ============================================================ */
 
 html[data-theme="dark"] {
-    --color-page-bg:            #1a1a1a;
-    --color-text:               #ffffff;
-    --color-navbar-bg:          #1f1f1f;
-    --color-highlight-bg:       #2a3a2a;
-    --color-pub-title:          #ffffff;
-    --color-accent:             #7fa185;
-    --color-accent-hover:       #5ab87a;
-    --color-pub-item-link:      #90b070;
-    --color-link-card:          #aab8f8;
-    --pub-mobile-overlay:       rgba(30, 30, 30, 0.92);
-    --shadow-publication-cover: 0 2px 4px rgba(0, 0, 0, 0.4);
+    --color-page-bg:              #1a1a1a;
+    --color-text:                 #ffffff;
+    --color-navbar-bg:            #1f1f1f;
+    --color-highlight-bg:         #2a3a2a;
+    --color-pub-title:            #ffffff;
+    --color-accent:               #7fa185;
+    --color-accent-hover:         #5ab87a;
+    --color-pub-item-link:        #90b070;
+    --color-link-card:            #aab8f8;
+    --pub-mobile-overlay:         rgba(30, 30, 30, 0.92);
+    --shadow-publication-cover:   0 2px 4px rgba(0, 0, 0, 0.4);
+    /* News theming */
+    --color-news-read-more-bg:    #2d6e6b;
+    --color-news-read-more-text:  #e0f7f6;
+    --color-news-badge-spotlight: #c47d08;
+    --color-news-badge-oral:      #5a8a6a;
+    --color-news-badge-internship:#6b3fa8;
 }
 
 /* Smooth transitions */
@@ -354,7 +365,7 @@ html[data-theme="dark"] .terminal-cursor {
     color: transparent !important;
 }
 
-/* Cards — background + rounded corners */
+/* Cards */
 html[data-theme="dark"] .card,
 html[data-theme="dark"] .card-body,
 html[data-theme="dark"] .card-header,
@@ -368,7 +379,6 @@ html[data-theme="dark"] .card {
     overflow: hidden;
 }
 
-/* Fix: body * { color } wipes border-radius on some browsers — restore key shapes */
 html[data-theme="dark"] .avatar-container {
     border-radius: 50% !important;
     overflow: hidden !important;
@@ -400,6 +410,26 @@ html[data-theme="dark"] .border,
 html[data-theme="dark"] .border-top,
 html[data-theme="dark"] .border-bottom {
     border-color: #3a3a3a !important;
+}
+
+/* News badges — override body * white rule */
+html[data-theme="dark"] .news-badge-spotlight {
+    background-color: var(--color-news-badge-spotlight) !important;
+    color: #ffffff !important;
+}
+html[data-theme="dark"] .news-badge-oral {
+    background-color: var(--color-news-badge-oral) !important;
+    color: #ffffff !important;
+}
+html[data-theme="dark"] .news-badge-internship {
+    background-color: var(--color-news-badge-internship) !important;
+    color: #ffffff !important;
+}
+
+/* Read More button */
+html[data-theme="dark"] .news-read-more {
+    background-color: var(--color-news-read-more-bg) !important;
+    color: var(--color-news-read-more-text) !important;
 }
 
 /* Toggle switch: fully exempt */
@@ -524,35 +554,35 @@ html[data-theme="dark"] .theme-slider::before {
     color: var(--color-accent) !important;
 }
 
-/* News badge colors */
+/* News badge colors — light mode */
 .news-badge-spotlight {
-    background-color: #f59e0b;
+    background-color: var(--color-news-badge-spotlight);
     color: #ffffff;
     font-size: 0.75em;
     padding: 2px 8px;
 }
 
 .news-badge-oral {
-    background-color: var(--color-accent);
+    background-color: var(--color-news-badge-oral);
     color: #ffffff;
     font-size: 0.75em;
     padding: 2px 8px;
 }
 
 .news-badge-internship {
-    background-color: #8b5cf6;
+    background-color: var(--color-news-badge-internship);
     color: #ffffff;
     font-size: 0.75em;
     padding: 2px 8px;
 }
 
-/* Read More button */
+/* Read More button — light mode */
 .news-read-more {
     display: inline-block;
     font-size: 0.78em;
     font-weight: 600;
-    color: #ffffff !important;
-    background-color: #38b2ac;
+    color: var(--color-news-read-more-text) !important;
+    background-color: var(--color-news-read-more-bg);
     border-radius: 20px;
     padding: 2px 10px;
     margin-left: 5px;
