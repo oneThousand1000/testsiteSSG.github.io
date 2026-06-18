@@ -54,7 +54,7 @@
 		{ text: "🧅 Added more layers. Fixed nothing.",      color: "#a78bfa" },
 		{ text: "🫡 'Just one more experiment'  (lie).",     color: "#60a5fa" },
 		{ text: "📉 Accuracy: 11%. Calling it baseline.",    color: "#94a3b8" },
-		{ text: "🐒 Infinite monkeys > my model righ now :)",        color: "#fb923c" },
+		{ text: "🐒 Infinite monkeys > my model right now :)",        color: "#fb923c" },
 		{ text: "🔮 Hyperparams chosen by vibes :3",           color: "#e879f9" },
 		{ text: "😴 Abstract written. Paper: 0 pages.",      color: "#94a3b8" },
 		{ text: "🤓 Technically it's not overfitting.",      color: "#38bdf8" },
