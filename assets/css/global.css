@@ -123,7 +123,6 @@ div.lazy {
     color: var(--color-accent);
 }
 
-/* Profile sidebar email + social icons (class also used for CV link in bio card). */
 a.follow_href {
     color: var(--color-accent);
     text-decoration: none;
@@ -145,7 +144,6 @@ a.profile_href {
     color: var(--color-accent);
 }
 
-/* Default nav + brand on dark navbar (Bootstrap navbar-light would otherwise be near-black). */
 .navbar-light .navbar-nav .nav-link {
     color: var(--color-accent);
 }
@@ -192,16 +190,12 @@ a.profile_href {
 }
 
 @keyframes blink {
-    from, to {
-        opacity: 1;
-    }
-    50% {
-        opacity: 0;
-    }
+    from, to { opacity: 1; }
+    50% { opacity: 0; }
 }
 
 /* -------------------------------------------------------------------------- */
-/* Publication list (_includes/widgets/publication_item.html)                */
+/* Publication list                                                            */
 /* -------------------------------------------------------------------------- */
 
 a.item_link {
@@ -245,12 +239,10 @@ a.item_link {
     background-color: var(--pub-mobile-overlay);
 }
 
-/* Legend: “highlighted” on publications page + matching row background */
 .text-highlight-bg {
     background-color: var(--color-highlight-bg);
 }
 
-/* Card header “view all” links (publication_card, research_overview) */
 .pub-link {
     color: var(--color-link-card);
 }
@@ -262,7 +254,7 @@ a.item_link {
 }
 
 /* -------------------------------------------------------------------------- */
-/* Profile sidebar (_includes/widgets/profile_card_mini.html)               */
+/* Profile sidebar                                                             */
 /* -------------------------------------------------------------------------- */
 
 .sticky-below-navbar {
@@ -304,7 +296,6 @@ a.item_link {
     margin-left: 5px;
 }
 
-/* Education / experience logos (_includes/widgets/experience_card.html) */
 .experience-inline-logo {
     height: 24px;
     width: auto;
@@ -338,23 +329,23 @@ body,
     transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
 }
 
-/* ── Body background ── */
+/* Body background */
 html[data-theme="dark"] body {
     background-color: #1a1a1a !important;
 }
 
-/* ── White text on ALL elements ── */
+/* White text on ALL elements */
 html[data-theme="dark"] body,
 html[data-theme="dark"] body * {
     color: #ffffff !important;
 }
 
-/* ── Links keep accent green ── */
+/* Links keep accent green */
 html[data-theme="dark"] a {
     color: var(--color-accent) !important;
 }
 
-/* ── Terminal colors ── */
+/* Terminal colors */
 html[data-theme="dark"] .terminal-zju {
     color: var(--color-terminal-accent) !important;
 }
@@ -363,7 +354,7 @@ html[data-theme="dark"] .terminal-cursor {
     color: transparent !important;
 }
 
-/* ── Cards ── */
+/* Cards — background + rounded corners */
 html[data-theme="dark"] .card,
 html[data-theme="dark"] .card-body,
 html[data-theme="dark"] .card-header,
@@ -374,20 +365,36 @@ html[data-theme="dark"] .card-footer {
 
 html[data-theme="dark"] .card {
     border-radius: 8px !important;
+    overflow: hidden;
 }
 
-/* ── Selected publications ── */
+/* Fix: body * { color } wipes border-radius on some browsers — restore key shapes */
+html[data-theme="dark"] .avatar-container {
+    border-radius: 50% !important;
+    overflow: hidden !important;
+}
+
+html[data-theme="dark"] .pub-badge {
+    border-radius: 12px !important;
+}
+
+html[data-theme="dark"] .badge,
+html[data-theme="dark"] .badge-pill {
+    border-radius: 10rem !important;
+}
+
+/* Selected publications */
 html[data-theme="dark"] .selected-publication {
     background-color: #2a3a2a !important;
 }
 
-/* ── Code blocks ── */
+/* Code blocks */
 html[data-theme="dark"] code,
 html[data-theme="dark"] pre {
     background-color: #2a2a2a !important;
 }
 
-/* ── Borders ── */
+/* Borders */
 html[data-theme="dark"] hr,
 html[data-theme="dark"] .border,
 html[data-theme="dark"] .border-top,
@@ -395,7 +402,7 @@ html[data-theme="dark"] .border-bottom {
     border-color: #3a3a3a !important;
 }
 
-/* ── Toggle switch: fully exempt from color overrides ── */
+/* Toggle switch: fully exempt */
 html[data-theme="dark"] .theme-switch-wrapper *,
 html[data-theme="dark"] .theme-switch-wrapper *::before,
 html[data-theme="dark"] .theme-switch-wrapper *::after {
@@ -405,9 +412,11 @@ html[data-theme="dark"] .theme-switch-wrapper *::after {
 }
 html[data-theme="dark"] .theme-slider {
     background-color: #4a5568 !important;
+    border-radius: 28px !important;
 }
 html[data-theme="dark"] .theme-slider::before {
     background-color: #ffffff !important;
+    border-radius: 50% !important;
 }
 
 /* ============================================================
@@ -484,47 +493,75 @@ html[data-theme="dark"] .theme-slider::before {
 /* ============================================================
    NEWS CARD
    ============================================================ */
-.news-content {
-    font-size: 0.92em;
-    line-height: 1.5;
-}
 
-.news-content .badge,
-.news-content .news-read-more {
-    margin-top: 3px !important;
-    margin-bottom: 0 !important;
-    vertical-align: middle;
-}
-
-/* Move badges to same line as text, reduce spacing */
-.news-item {
+.news-row {
     font-size: 0.92em;
     line-height: 1.6;
-    row-gap: 0 !important;
 }
-   
+
+.news-year-col {
+    min-width: 52px;
+    flex-shrink: 0;
+    font-size: 0.95em;
+}
+
+.news-body-col {
+    min-width: 0;
+}
+
+.news-date-col {
+    font-size: 0.85em;
+    flex-shrink: 0;
+}
+
+.news-body-col .badge,
+.news-body-col .news-read-more {
+    vertical-align: middle;
+    margin-left: 4px;
+}
+
 .news-content a {
     color: var(--color-accent) !important;
 }
+
+/* News badge colors */
 .news-badge-spotlight {
     background-color: #f59e0b;
-    color: #fff;
-    font-size: 0.75em;
-    padding: 2px 8px;
-}
-.news-badge-oral {
-    background-color: var(--color-accent);
-    color: #fff;
-    font-size: 0.75em;
-    padding: 2px 8px;
-}
-.news-badge-internship {
-    background-color: #8b5cf6;
-    color: #fff;
+    color: #ffffff;
     font-size: 0.75em;
     padding: 2px 8px;
 }
 
-.news-card-wrapper {
-    margin-top: 1.5rem;
+.news-badge-oral {
+    background-color: var(--color-accent);
+    color: #ffffff;
+    font-size: 0.75em;
+    padding: 2px 8px;
+}
+
+.news-badge-internship {
+    background-color: #8b5cf6;
+    color: #ffffff;
+    font-size: 0.75em;
+    padding: 2px 8px;
+}
+
+/* Read More button */
+.news-read-more {
+    display: inline-block;
+    font-size: 0.78em;
+    font-weight: 600;
+    color: #ffffff !important;
+    background-color: #38b2ac;
+    border-radius: 20px;
+    padding: 2px 10px;
+    margin-left: 5px;
+    vertical-align: middle;
+    text-decoration: none !important;
+    transition: opacity 0.2s;
+}
+
+.news-read-more:hover {
+    opacity: 0.8;
+    text-decoration: none !important;
 }
