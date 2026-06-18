@@ -595,3 +595,16 @@ html[data-theme="dark"] .theme-slider::before {
     opacity: 0.8;
     text-decoration: none !important;
 }
+
+/* News page back button */
+.news-page-back-btn {
+    background-color: var(--color-accent);
+    color: #ffffff !important;
+    border: none;
+}
+
+.news-page-back-btn:hover {
+    background-color: var(--color-accent-hover);
+    color: #ffffff !important;
+    opacity: 0.9;
+}
