@@ -13,7 +13,7 @@
     --color-text: #24292e;
     --color-highlight-bg: #eff4ed;
     --color-nav-active-text: #ffffff;
-    --color-navbar-bg: #525957;
+    --color-navbar-bg: #3d4a40;
     --font-family-monospace: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
     --sticky-below-nav: 80px;
     --shadow-publication-cover: 0 2px 4px rgba(0, 0, 0, 0.1);
@@ -25,6 +25,8 @@
     --color-news-badge-oral: #7fa185;
     --color-news-badge-internship: #8b5cf6;
 }
+
+/*#525957; #1f1f1f; */
 
 /* Publications page: year sidebar (scrollspy). */
 .publications-year-nav.nav-pills .nav-link {
@@ -313,7 +315,7 @@ a.item_link {
 html[data-theme="dark"] {
     --color-page-bg:              #1a1a1a;
     --color-text:                 #ffffff;
-    --color-navbar-bg:            #1f1f1f;
+    --color-navbar-bg:            #1a1f1b;
     --color-highlight-bg:         #2a3a2a;
     --color-pub-title:            #ffffff;
     --color-accent:               #7fa185;
@@ -697,4 +699,9 @@ html[data-theme="dark"] .nav-status-label {
 
 html[data-theme="dark"] .nav-status-name {
     color: #ffffff !important;
+}
+
+.terminal-typing {
+    color: var(--color-terminal-fg-dim);
+    font-style: normal;
 }
