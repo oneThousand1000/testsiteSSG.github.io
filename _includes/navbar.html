@@ -14,12 +14,15 @@
                 </li>
                 {% endfor %}
             </ul>
-			
-			<!-- Dark/Light Toggle -->
-            <button id="theme-toggle" aria-label="Toggle dark/light mode" title="Toggle dark/light mode">
-              <span id="theme-icon">🌙</span>
-            </button>
-			
+			<!-- Dark/Light Toggle Switch -->
+			<div class="theme-switch-wrapper" title="Toggle dark/light mode">
+				<label class="theme-switch" for="theme-toggle">
+					<input type="checkbox" id="theme-toggle" aria-label="Toggle dark/light mode">
+					<span class="theme-slider">
+						<span class="theme-slider-icon">☀️</span>
+					</span>
+				</label>
+			</div>	
         </div>
     </div>
 </nav>
