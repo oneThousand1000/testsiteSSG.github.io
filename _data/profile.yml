@@ -36,8 +36,8 @@ short_bio: >-
   <p> I am also <b>a lazy and amateur painter</b>.
   </p>
 
-portrait_url: /assets/images/photos/profile-yiqian.png 
-portrait_url_var1: /assets/images/photos/profile-yiqian-var1.png
+portrait_url: /assets/images/photos/photo.png 
+portrait_url_var1: /assets/images/photos/photo.png
 
 # portrait_caption: >-
 #   Photo by Manja Vitolic on Unsplash (this caption is optional, comment it out to disable).
