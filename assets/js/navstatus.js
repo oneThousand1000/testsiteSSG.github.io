@@ -77,7 +77,7 @@
 		{ text: "🤥 GPT said my work already exists",       color: "#f87171" },
 		{ text: "💬 Asked Claude to write my rebuttal",     color: "#38bdf8" },
 		{ text: "🤖 The LLM has opinions now. Great.",      color: "#e879f9" },
-		{ text: "👁️ the model is watching this badge",      color: "#4ade80" },
+		{ text: "👁️ The model is watching this badge",      color: "#4ade80" },
 	];
 
     let current = 0;
