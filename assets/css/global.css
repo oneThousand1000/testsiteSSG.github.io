@@ -509,9 +509,10 @@ html[data-theme="dark"] .theme-slider::before {
 }
 
 .news-year-col {
-    min-width: 48px;
+    min-width: 40px;
     flex-shrink: 0;
     font-size: 0.95em;
+	align-self: flex-start;
 }
 
 .news-body-col {
