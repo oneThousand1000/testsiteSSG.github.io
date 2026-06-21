@@ -719,7 +719,24 @@ html[data-theme="dark"] .nav-status-mode-wrap {
     color: rgba(255, 255, 255, 0.5) !important;
 }
 
-.terminal-typing {
-    color: var(--color-terminal-fg-dim);
-    font-style: normal;
+
+/* ============================================================
+   EXPERIENCE / EDUCATION LOGO ALIGNMENT
+   ============================================================ */
+
+.experience-logo-col {
+    width: 28px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 8px;
+}
+
+.experience-inline-logo {
+    max-height: 24px;
+    max-width: 24px;
+    width: auto;
+    height: auto;
+    object-fit: contain;
 }
