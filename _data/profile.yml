@@ -67,10 +67,15 @@ experience:
   position: Research Assistant
   date: Jan 2021 - Dec 2023
   
-- name: Ahsanullah University of Science and Technology
+- name: AUST
   logo: /assets/images/badges/aust.png 
   position: Lecturer
   date: July 2019 - Aug 2024
+  
+ - name: Enosis Solutions
+  logo: /assets/images/badges/enosis.png 
+  position: Software Engineer
+  date: Oct 2018 - Dec 2018
   
 
   
