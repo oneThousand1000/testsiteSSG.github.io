@@ -569,6 +569,13 @@ html[data-theme="dark"] .theme-slider::before {
     padding: 2px 8px;
 }
 
+.news-badge-award {
+    background-color: #0ea5e9;
+    color: #ffffff;
+    font-size: 0.75em;
+    padding: 2px 8px;
+}
+
 /* Read More button — light mode */
 .news-read-more {
     display: inline-block;
@@ -602,13 +609,6 @@ html[data-theme="dark"] .theme-slider::before {
     opacity: 0.9;
 }
 
-/* Default badge fallback — any badge not explicitly styled still looks like a pill */
-.news-body-col .badge {
-    background-color: #94a3b8;
-    color: #ffffff;
-    font-size: 0.75em;
-    padding: 2px 8px;
-}
 
 /* ============================================================
    LIVE STATUS BADGE — navbar
