@@ -166,35 +166,12 @@ a.profile_href {
     color: var(--color-accent);
 }
 
-.terminal-text {
-    color: var(--color-accent);
-    margin-right: 1.5rem;
-    padding-left: 0;
-    display: inline-flex;
-    align-items: center;
-}
-
-.terminal-zju {
-    color: var(--color-terminal-accent);
-}
-
-.terminal-dim {
-    color: var(--color-terminal-fg-dim);
-}
-
 .navbar-toggler-compact {
     font-size: 1em;
     padding: 0.5em;
 }
 
-.terminal-cursor {
-    display: inline-block;
-    width: 2px;
-    height: 1em;
-    background-color: var(--color-terminal-accent);
-    margin-left: 2px;
-    animation: blink 1s step-end infinite;
-}
+
 
 @keyframes blink {
     from, to { opacity: 1; }
