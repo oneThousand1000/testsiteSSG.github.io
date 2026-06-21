@@ -555,6 +555,20 @@ html[data-theme="dark"] .theme-slider::before {
     padding: 2px 8px;
 }
 
+.news-badge-masters {
+    background-color: #0ea5e9;
+    color: #ffffff;
+    font-size: 0.75em;
+    padding: 2px 8px;
+}
+
+.news-badge-graduation {
+    background-color: #ec4899;
+    color: #ffffff;
+    font-size: 0.75em;
+    padding: 2px 8px;
+}
+
 /* Read More button — light mode */
 .news-read-more {
     display: inline-block;
@@ -716,4 +730,16 @@ html[data-theme="dark"] .nav-status-mode-wrap {
     width: auto;
     height: auto;
     object-fit: contain;
+}
+
+/* Year-divider line — more visible */
+.news-divider-year {
+    border: none;
+    border-top: 1.5px solid rgba(0, 0, 0, 0.15);
+    margin-top: 14px !important;
+    margin-bottom: 6px !important;
+}
+
+html[data-theme="dark"] .news-divider-year {
+    border-top-color: rgba(255, 255, 255, 0.18) !important;
 }

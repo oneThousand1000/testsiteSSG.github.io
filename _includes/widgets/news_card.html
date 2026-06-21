@@ -47,10 +47,13 @@
 
             </div>
 
-            {% unless forloop.last %}
-                <hr class="my-1" style="border-color: var(--color-highlight-bg);">
+			{% unless forloop.last %}
+                {% assign next_item = news_items[forloop.index] %}
+                {% assign next_year = next_item.date | date: "%Y" %}
+                {% if next_year != item_year %}
+                    <hr class="my-2 news-divider-year">
+                {% endif %}
             {% endunless %}
-
         {% endfor %}
 
     </div>
