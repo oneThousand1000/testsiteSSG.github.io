@@ -54,23 +54,25 @@ education:
 experience:
 - name: Microsoft
   logo: /assets/images/badges/microsoft.png 
-  position: "Applied Science Intern (Team: Agent 365)"
+  position: "Applied Science Intern <br/> (Team: Agent 365)"
   date: Jun 2026 - Present
   
 - name: University of California, Riverside
   logo: /assets/images/badges/ucr.png 
-  position: Graduate Research and Teaching Assistant
+  position: Graduate Research Assistant <br/> Graduate Teaching Assistant
   date: Sep 2024 - Present
+  
+- name: BUET
+  logo: /assets/images/badges/buet.png 
+  position: Research Assistant
+  date: Jan 2021 - Dec 2023
   
 - name: Ahsanullah University of Science and Technology
   logo: /assets/images/badges/aust.png 
   position: Lecturer
   date: July 2019 - Aug 2024
   
-- name: Bangladesh University of Engineering and Technology
-  logo: /assets/images/badges/buet.png 
-  position: Research Assistant
-  date: Jan 2021 - Dec 2023
+
   
   
  
