@@ -3,8 +3,7 @@ primary_name: "G M Shahariar"
 # navbar_name: "G M Shahariar"
 
 positions:
-- logo: /assets/images/badges/photo.png  # Logo is optional
-  name: 2nd year Ph.D. Student <br/> University of California, Riverside
+- name: 2nd year Ph.D. Student <br/> University of California, Riverside
 # - logo: 
 #   name: 
 
