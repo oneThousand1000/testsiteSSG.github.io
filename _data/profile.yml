@@ -39,17 +39,17 @@ education:
 - name: University of California, Riverside
   logo: /assets/images/badges/ucr.png 
   position: Ph.D. in Computer Science
-  date: Sep. 2024 - Present
+  date: Sep 2024 - Present
   
 - name: University of California, Riverside
-  logo: /assets/images/badges/ucr2.jpg 
+  logo: /assets/images/badges/ucr.png 
   position: M.Sc. in Computer Science
-  date: Sep. 2024 - June 2026
+  date: Sep 2024 - June 2026
   
 - name: Ahsanullah University of Science and Technology
   logo: /assets/images/badges/aust.png 
-  position: B.Sc. in Computer Science and Engineering
-  date: Sep. 2014 - Dec. 2026
+  position: B.Sc. in Computer Science
+  date: Sep 2014 - Dec 2026
 
 experience:
 - name: Codec Avatars Lab, Meta
