@@ -49,21 +49,30 @@ education:
 - name: Ahsanullah University of Science and Technology
   logo: /assets/images/badges/aust.png 
   position: B.Sc. in Computer Science
-  date: Sep 2014 - Dec 2026
+  date: Sep 2014 - Dec 2018
 
 experience:
-- name: Codec Avatars Lab, Meta
-  logo: /assets/images/badges/meta.jpg 
-  position:  >- 
-    Research Scientist Intern
-  date: Jun. 2025 - Dec. 2025
-- name: ETH Zürich
-  logo: /assets/images/badges/eth.png
-  logo2: /assets/images/badges/logo-vlg-text.png
-  position:  >- 
-    Computer Vision and Learning Group <br/>
-    Academic Guest
-  date: May. 2024 - April. 2025
+- name: Microsoft
+  logo: /assets/images/badges/microsoft.png 
+  position: Applied Science Intern (Team: Agent 365)
+  date: Jun 2026 - Present
+  
+- name: University of California, Riverside
+  logo: /assets/images/badges/ucr.png 
+  position: Graduate Research and Teaching Assistant
+  date: Sep 2024 - Present
+  
+- name: Ahsanullah University of Science and Technology
+  logo: /assets/images/badges/aust.png 
+  position: Lecturer
+  date: July 2019 - Aug 2024
+  
+- name: Bangladesh University of Engineering and Technology
+  logo: /assets/images/badges/buet.png 
+  position: Research Assistant
+  date: Jan 2021 - Dec 2023
+  
+ 
 
 
 
