@@ -54,7 +54,7 @@ education:
 experience:
 - name: Microsoft
   logo: /assets/images/badges/microsoft.png 
-  position: Applied Science Intern (Team: Agent 365)
+  position: "Applied Science Intern (Team: Agent 365)"
   date: Jun 2026 - Present
   
 - name: University of California, Riverside
