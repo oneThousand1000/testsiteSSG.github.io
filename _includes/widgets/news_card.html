@@ -1,34 +1,28 @@
-<div class="card border-0 shadow-sm p-3 mb-4">
+<div class="card border-0 shadow-sm p-0 mb-4">
+    <h6 class="border-bottom border-gray p-3 mb-0 d-flex align-items-center justify-content-between">
+        <span>
+            <i class="fas fa-rss mr-2" style="color: var(--color-accent);"></i>
+            <span style="letter-spacing: 0.08em; font-size: 0.85em; font-weight: 700;">NEWS</span>
+        </span>
+        <a href="{{ '/news' | relative_url }}" class="pub-link" style="font-size: 0.82em; font-weight: 600;">
+            (view all <i class="fas fa-angle-double-right"></i>)
+        </a>
+    </h6>
     <div class="card-body">
-
-        <h5 class="card-title mb-3 d-flex align-items-center justify-content-between">
-            <span>
-                <i class="fas fa-rss mr-2" style="color: var(--color-accent);"></i>
-                <span style="letter-spacing: 0.08em; font-size: 0.85em; font-weight: 700;">NEWS</span>
-            </span>
-            <a href="{{ '/news' | relative_url }}" class="pub-link" style="font-size: 0.82em; font-weight: 600;">
-                (view all <i class="fas fa-angle-double-right"></i>)
-            </a>
-        </h5>
-
         {% assign news_items = site.news | sort: "date" | reverse %}
         {% if include.limit %}
             {% assign news_items = news_items | limit: include.limit %}
         {% endif %}
-
         {% assign prev_year = "" %}
         {% for item in news_items %}
             {% assign item_year = item.date | date: "%Y" %}
-
             <div class="d-flex align-items-baseline news-row py-2">
-
                 <div class="news-year-col mr-3" style="min-width: 52px; flex-shrink: 0;">
                     {% if item_year != prev_year %}
                         <strong>{{ item_year }}</strong>
                         {% assign prev_year = item_year %}
                     {% endif %}
                 </div>
-
                 <div class="news-body-col flex-grow-1" style="min-width: 0;">
                     {{ item.content | remove: '<p>' | remove: '</p>' | strip }}
                     {% for badge in item.badges %}
@@ -40,14 +34,11 @@
                         {% endfor %}
                     {% endif %}
                 </div>
-
                 <div class="news-date-col ml-3 text-muted" style="white-space: nowrap; font-size: 0.85em; flex-shrink: 0;">
                     {{ item.date | date: "%b %d" }}
                 </div>
-
             </div>
-
-			{% unless forloop.last %}
+            {% unless forloop.last %}
                 {% assign next_item = news_items[forloop.index] %}
                 {% assign next_year = next_item.date | date: "%Y" %}
                 {% if next_year != item_year %}
@@ -55,6 +46,5 @@
                 {% endif %}
             {% endunless %}
         {% endfor %}
-
     </div>
 </div>
