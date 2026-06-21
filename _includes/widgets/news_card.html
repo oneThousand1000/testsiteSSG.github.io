@@ -16,7 +16,7 @@
         {% assign prev_year = "" %}
         {% for item in news_items %}
             {% assign item_year = item.date | date: "%Y" %}
-            <div class="d-flex align-items-baseline news-row py-2">
+            <div class="d-flex align-items-baseline news-row py-1">
                 <div class="news-year-col mr-3" style="min-width: 52px; flex-shrink: 0;">
                     {% if item_year != prev_year %}
                         <strong>{{ item_year }}</strong>
