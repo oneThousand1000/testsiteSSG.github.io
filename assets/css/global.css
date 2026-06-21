@@ -576,6 +576,13 @@ html[data-theme="dark"] .theme-slider::before {
     padding: 2px 8px;
 }
 
+.news-badge-poster {
+    background-color: #ec4899;
+    color: #ffffff;
+    font-size: 0.75em;
+    padding: 2px 8px;
+}
+
 /* Read More button — light mode */
 .news-read-more {
     display: inline-block;
