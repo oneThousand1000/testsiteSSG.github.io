@@ -53,4 +53,16 @@ $(function () {
             window.scrollTo({ top: 0, behavior: 'smooth' });
         });
     }
+	
+	// Fix scrollspy not updating after clicking year nav links
+    $('[data-spy="scroll"]').each(function () {
+        var $spy = $(this).scrollspy('refresh');
+    });
+
+    // Re-refresh scrollspy after any nav link click + scroll settles
+    $('#navbar-year a').on('click', function () {
+        setTimeout(function () {
+            $('[data-spy="scroll"]').scrollspy('refresh');
+        }, 500);
+    });
 })
