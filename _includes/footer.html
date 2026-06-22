@@ -8,13 +8,14 @@
                             <i>Last updated: {{ "now" | date: "%b %Y" }}</i>
                         </div>
                     </div>
-                    <div class="col-auto">
-                        <div class="text-center">
-                            <a href="https://hits.seeyoufarm.com" target="_blank">
-                                <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Ftestsitessg.github.io&count_bg=%237fa185&title_bg=%23555555&icon=&icon_color=%23E7E7E7&title=visitors&edge_flat=true" alt="Visitor Counter"/>
-                            </a>
-                        </div>
-                    </div>
+
+					<div class="col-auto">
+						<div class="text-center text-muted" style="font-size: 0.85em;">
+							<i class="fas fa-eye mr-1"></i>
+							<span id="visitor-count">...</span> visitors
+						</div>
+					</div>
+
                     <div class="col-auto ml-auto">
                         <div class="text-right text-muted">
                             {{ site.data.display.footer_text }}
