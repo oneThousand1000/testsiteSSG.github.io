@@ -932,3 +932,8 @@ html[data-theme="dark"] #back-to-top {
 html[data-theme="dark"] #back-to-top:hover {
     background-color: var(--color-accent) !important;
 }
+
+/* Allow scrollspy to reach bottom year sections */
+body {
+    padding-bottom: 60vh !important;
+}
