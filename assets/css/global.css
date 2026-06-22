@@ -772,3 +772,34 @@ html[data-theme="dark"] .news-divider-year {
 html[data-theme="dark"] .card > .card-body {
     padding-bottom: 0.25rem !important;
 }
+
+/* ============================================================
+   PUBLICATION CARD HEADER
+   ============================================================ */
+
+/* view all — accent green instead of purple */
+.pub-link-accent {
+    color: var(--color-accent) !important;
+    font-size: 0.82em;
+    font-weight: 600;
+}
+
+.pub-link-accent:hover {
+    color: var(--color-accent-hover) !important;
+    text-decoration: none;
+}
+
+/* Equal contribution note */
+.pub-equal-contribution {
+    font-size: 0.78em;
+    font-weight: 400;
+    color: var(--color-text);
+    opacity: 0.6;
+    font-style: italic;
+    white-space: nowrap;
+}
+
+html[data-theme="dark"] .pub-equal-contribution {
+    color: #ffffff !important;
+    opacity: 0.5;
+}
