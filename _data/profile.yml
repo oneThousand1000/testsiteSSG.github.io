@@ -27,8 +27,22 @@ short_bio: >-
   </p>
   
   <p>
+  
+  <i class="fa-solid fa-bullhorn"></i>
+  <i class="fa-solid fa-mug-hot"></i>
+  <i class="fa-utility-fill fa-semibold fa-mug-hot" style="color: rgb(120, 4, 4);"></i>
+  <i class="fa-solid fa-bullhorn" style="color: rgb(120, 4, 4);"></i>
+  <i class="fa-solid fa-comments"></i>
+  <i class="fa-solid fa-handshake"></i>
+  🚨 Summer ‘26: I’ll be a student researcher with the GenAI team at Google DeepMind Bengaluru with Gagan Madan, working on evals and LLM postraining for long-horizon agentic tool use 🛺🚦☕
+  
   </p>
-
+  
+  <p>
+  I am also generally interested in computer vision, information retrieval, efficient+deployable ML, and adaptive generative models. If you are an undergrad or masters student interested in working with me, send me an email (I’ll do my best to reply)! 
+  Reach me: x[at]cs[dot]x[dot]edu
+  </p>
+  
   <p> I am also <b>a lazy and amateur painter</b>.</p>
 
 portrait_url: /assets/images/photos/shahariar.jpg 
