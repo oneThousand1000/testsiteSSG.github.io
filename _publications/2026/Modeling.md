@@ -9,7 +9,7 @@ pub_last:       ""
 pub_date:       "2026"
 pub_ab:         "ICML"
 abstract: >-
-	<strong>TL;DR</strong>: We model and steer LLM reasoning as outcome-aligned trajectories over FSM states, enabling sentence-level inference time control via latent interventions.
+  <strong>TL;DR</strong>: We model and steer LLM reasoning as outcome-aligned trajectories over FSM states, enabling sentence-level inference time control via latent interventions.
 
 cover:          /assets/images/publications/genlca.png
 authors:
