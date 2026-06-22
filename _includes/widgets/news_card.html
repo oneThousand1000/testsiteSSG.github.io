@@ -4,9 +4,6 @@
             <i class="fas fa-rss mr-2" style="color: var(--color-accent);"></i>
             News
         </span>
-        <a href="{{ '/news' | relative_url }}" class="pub-link" style="font-size: 0.82em; font-weight: 600;">
-            (view all <i class="fas fa-angle-double-right"></i>)
-        </a>
     </h6>
     <div class="card-body" style="padding-top: 0.5rem;">
         {% assign news_items = site.news | sort: "date" | reverse %}
