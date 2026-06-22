@@ -4,8 +4,8 @@ date:           2026-05-23 00:00:00 +0800
 selected:       true
 pub:            "ICML"
 pub_pre:        ""
-pub_post:       ' <span class="badge badge-pill badge-publication" style="background-color: #91C4C3; color: white;">Oral</span>'
-pub_last:       ""
+pub_post:       ""
+pub_last:       ' <span class="badge badge-pill badge-publication" style="background-color: #91C4C3; color: white;">Oral</span>'
 pub_date:       "2026"
 pub_ab:         "ICML"
 abstract: >-
