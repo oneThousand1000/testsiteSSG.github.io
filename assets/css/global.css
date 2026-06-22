@@ -697,17 +697,13 @@ html[data-theme="dark"] .nav-status-badge {
     box-shadow: 0 0 12px rgba(74, 222, 128, 0.15) !important;
 }
 
-html[data-theme="dark"] .nav-status-badge * {
+html[data-theme="dark"] .nav-status-badge *:not(.nav-status-mode):not(.nav-status-dot) {
     color: inherit !important;
 }
 
 html[data-theme="dark"] .nav-status-label {
     color: #4ade80 !important;
     text-shadow: 0 0 8px rgba(74, 222, 128, 0.6) !important;
-}
-
-html[data-theme="dark"] .nav-status-dot {
-    box-shadow: 0 0 0 0 rgba(74, 222, 128, 0.9) !important;
 }
 
 html[data-theme="dark"] .nav-status-name {
