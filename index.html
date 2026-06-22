@@ -19,7 +19,7 @@ navbar_title: Home
             {% assign count_news = site.news | size %}
             {% if count_news > 0 %}
                 <div class="mt-4">
-                    {% include widgets/news_card.html limit=site.data.display.homepage.num_news %}
+                    {% include widgets/news_card.html %}
                 </div>
             {% endif %}
         {% endif %}
