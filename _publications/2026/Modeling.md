@@ -1,6 +1,6 @@
 ---
 title:          "Modeling Hierarchical Thinking in Large Reasoning Models"
-date:           2026-05-23 00:00:00
+date:           2026-05-23 00:00:00 +0800
 selected:       true
 pub:            "ICML"
 pub_pre:        ""
