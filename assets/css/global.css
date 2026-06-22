@@ -759,3 +759,20 @@ html[data-theme="dark"] .nav-status-mode-wrap {
 html[data-theme="dark"] .news-divider-year {
     border-top-color: rgba(255, 255, 255, 0.18) !important;
 }
+
+/* ============================================================
+   BIO CARD — reduce bottom gap
+   ============================================================ */
+
+.card.bg-white > .card-body {
+    padding-bottom: 0.25rem !important;
+}
+
+.card.bg-white .row.p-3 {
+    padding-bottom: 0 !important;
+    margin-bottom: 0 !important;
+}
+
+html[data-theme="dark"] .card > .card-body {
+    padding-bottom: 0.25rem !important;
+}
