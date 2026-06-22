@@ -7,7 +7,7 @@ pub_pre:        ""
 pub_post:       ""
 pub_last:       ""
 pub_date:       "2025"
-pub_ab:         "SN Computer Science"
+pub_ab:         "Springer Nature"
 abstract: >-
   <strong>TL;DR</strong>: We propose a novel methodology consisting of four distinct approaches using summarization and augmentation to detect Bengali fake news.
 
