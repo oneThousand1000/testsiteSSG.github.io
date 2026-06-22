@@ -888,3 +888,47 @@ html[data-theme="dark"] .abstract-links a:hover {
     color: var(--color-accent-hover) !important;
     text-decoration: none;
 }
+
+/* ============================================================
+   BACK TO TOP BUTTON
+   ============================================================ */
+
+#back-to-top {
+    position: fixed;
+    bottom: 32px;
+    right: 32px;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background-color: #2d2d2d;
+    color: #ffffff;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s ease, background-color 0.2s;
+    z-index: 999;
+}
+
+#back-to-top.visible {
+    opacity: 1;
+    visibility: visible;
+}
+
+#back-to-top:hover {
+    background-color: var(--color-accent);
+}
+
+html[data-theme="dark"] #back-to-top {
+    background-color: #3a3a3a !important;
+    color: #ffffff !important;
+}
+
+html[data-theme="dark"] #back-to-top:hover {
+    background-color: var(--color-accent) !important;
+}
