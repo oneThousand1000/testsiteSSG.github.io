@@ -1,12 +1,18 @@
 <footer class="footer">
     <div class="{% if page.container_class %}{{ page.container_class }}{% else %}container-lg{% endif %}">
         <div class="row my-3">
-            <!-- Align footer content with main content column (e.g., the col-lg-9 on the homepage) -->
             <div class="col-12 col-lg-9 ml-auto">
                 <div class="row align-items-end">
                     <div class="col">
                         <div class="text-muted">
                             <i>Last updated: {{ "now" | date: "%b %Y" }}</i>
+                        </div>
+                    </div>
+                    <div class="col-auto">
+                        <div class="text-center">
+                            <a href="https://hits.seeyoufarm.com" target="_blank">
+                                <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Ftestsitessg.github.io&count_bg=%237fa185&title_bg=%23555555&icon=&icon_color=%23E7E7E7&title=visitors&edge_flat=true" alt="Visitor Counter"/>
+                            </a>
                         </div>
                     </div>
                     <div class="col-auto ml-auto">
