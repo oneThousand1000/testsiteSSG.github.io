@@ -803,3 +803,67 @@ html[data-theme="dark"] .pub-equal-contribution {
     color: #ffffff !important;
     opacity: 0.5;
 }
+
+/* ============================================================
+   PUBLICATION ITEM — improved colors
+   ============================================================ */
+
+/* Title — stronger, darker */
+.pub-item-title {
+    color: #1a1f1b !important;
+    font-size: 1.05em !important;
+    font-weight: 600 !important;
+}
+
+html[data-theme="dark"] .pub-item-title {
+    color: #f0f0f0 !important;
+}
+
+/* Authors */
+.pub-item-title + p.small {
+    color: #3a3a3a !important;
+    margin-top: 3px !important;
+}
+
+html[data-theme="dark"] .pub-item-title + p.small {
+    color: #cccccc !important;
+}
+
+/* Venue line (ICML, Oral, year) */
+.pub-item-title + p.small + p.small {
+    color: #2d2d2d !important;
+    margin-top: 2px !important;
+}
+
+html[data-theme="dark"] .pub-item-title + p.small + p.small {
+    color: #dddddd !important;
+}
+
+/* Abstract text */
+.pub-item-title + p.small + p.small + p.small.text-muted {
+    color: #555555 !important;
+    margin-top: 4px !important;
+}
+
+html[data-theme="dark"] .pub-item-title + p.small + p.small + p.small.text-muted {
+    color: #b0b0b0 !important;
+}
+
+/* Links [Arxiv] [Video] etc */
+.abstract-links a {
+    color: var(--color-accent) !important;
+    font-weight: 500;
+    margin-right: 2px;
+}
+
+.abstract-links a:hover {
+    color: var(--color-accent-hover) !important;
+    text-decoration: none;
+}
+
+/* Equal contribution italic */
+.pub-author-equal {
+    color: var(--color-accent);
+    font-style: italic;
+    font-size: 0.9em;
+}

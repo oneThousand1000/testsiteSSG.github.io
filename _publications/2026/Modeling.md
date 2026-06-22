@@ -18,9 +18,8 @@ authors:
   - Ali Nazari 
   - Nael Abu-Ghazaleh
   
-links: 
-  Arxiv: https://arxiv.org/abs/2604.07273 
-  Video: https://youtu.be/m02RMzXold4 
-  Project: https://onethousandwu.com/GenLCA-Page
-  Supplementary: https://drive.google.com/file/d/1OaGf1Cq-g1jNgrQJ4Knqcy9XbUvDVoMA/view?usp=sharing 
+links:
+  Openreview: https://openreview.net/forum?id=N44P3zrrgO 
+  Arxiv: https://arxiv.org/pdf/2510.22437
+  Code: https://github.com/shahariar-shibli/CoT-FSM
 --- 
