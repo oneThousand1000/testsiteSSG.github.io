@@ -21,7 +21,7 @@ short_bio_text_justify: true
 short_bio: >-
   <p>I am a second year CS Ph.D. student in the Department of Computer Science and Engineering at the University of California - Riverside, where
   I spend most of my time thinking about (1) <strong>how to better understand and formalize the chain-of-thought (CoT) reasoning process of large reasoning models
-  (LRMs)</strong>, and use that understanding to improve their performance, and (2) <strong>how to make multimodal LLMs (MLLMs) safer and more aligned with human values
+  (LRMs)</strong>, and (2) <strong>how to make multimodal LLMs (MLLMs) safer and more aligned with human values
   through mechanistic interpretability</strong>. I am very fortunate to be a member of the <strong>SEAS Lab</strong> and 
   advised by <strong>Professor <a href="https://www.cs.ucr.edu/~nael/" class="profile_href">Nael Abu-Ghazaleh</a></strong>. 
   </p>
