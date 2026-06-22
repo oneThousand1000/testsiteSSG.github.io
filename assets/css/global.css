@@ -935,5 +935,5 @@ html[data-theme="dark"] #back-to-top:hover {
 
 /* Allow scrollspy to reach bottom year sections */
 body {
-    padding-bottom: 60vh !important;
+    padding-bottom: 70vh !important;
 }
