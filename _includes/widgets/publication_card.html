@@ -7,11 +7,14 @@
             <a href="{{ 'publications' | relative_url }}" class="pub-link-accent ml-2">(view all <i class="fas fa-angle-double-right"></i>)</a>
         </span>
         <span class="pub-equal-contribution">* Equal contribution</span>
+		<a href="https://scholar.google.com/citations?user={{ site.data.profile.gscholar }}" target="_blank" class="pub-scholar-link">
+            <i class="ai ai-google-scholar mr-1"></i> Google Scholar
+        </a>
     </h6>
     {% for item in publications limit:include.limit %}
         {% include widgets/publication_item.html item=item first=forloop.first last=forloop.last %}
     {% endfor %}
     <h6 class="d-block p-3 mt-0 text-right">
-        <a href="{{ 'publications' | relative_url }}" class="pub-link">All publications <i class="fas fa-angle-double-right"></i></a>
+        <a href="{{ 'publications' | relative_url }}" class="pub-link-accent ml-2">All publications <i class="fas fa-angle-double-right"></i></a>
     </h6>
 </div>

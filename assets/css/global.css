@@ -851,14 +851,22 @@ html[data-theme="dark"] .pub-item-title + p.small + p.small + p.small.text-muted
 
 /* Links [Arxiv] [Video] etc */
 .abstract-links a {
-    color: var(--color-accent) !important;
+    color: #3b82f6 !important;
     font-weight: 500;
     margin-right: 2px;
 }
 
 .abstract-links a:hover {
-    color: var(--color-accent-hover) !important;
+    color: #2563eb !important;
     text-decoration: none;
+}
+
+html[data-theme="dark"] .abstract-links a {
+    color: #60a5fa !important;
+}
+
+html[data-theme="dark"] .abstract-links a:hover {
+    color: #93c5fd !important;
 }
 
 /* Equal contribution italic */
@@ -866,4 +874,17 @@ html[data-theme="dark"] .pub-item-title + p.small + p.small + p.small.text-muted
     color: var(--color-accent);
     font-style: italic;
     font-size: 0.9em;
+}
+
+.pub-scholar-link {
+    font-size: 0.82em;
+    font-weight: 500;
+    color: var(--color-accent) !important;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.pub-scholar-link:hover {
+    color: var(--color-accent-hover) !important;
+    text-decoration: none;
 }
