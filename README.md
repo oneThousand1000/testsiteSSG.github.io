@@ -1,6 +1,6 @@
 # academic-homepage
 
-![Preview](assets/images/overview.png)
+![Preview](assets/images/etc/preview.png)
 
 [![pages-build-deployment](https://github.com/luost26/academic-homepage/actions/workflows/pages/pages-build-deployment/badge.svg)](https://github.com/luost26/academic-homepage/actions/workflows/pages/pages-build-deployment)
 [![W3C Validation](https://img.shields.io/w3c-validation/html?targetUrl=https%3A%2F%2Fluost26.github.io%2Facademic-homepage)](https://validator.nu/?doc=https%3A%2F%2Fluost26.github.io%2Facademic-homepage)
@@ -10,13 +10,16 @@
 
 A GitHub Pages (Jekyll) template for personal academic website. Click [here](https://luost.me/academic-homepage/) to see the demo.
 
-## Attribution (Required)
+## Attribution
 
-This repository is a customized fork of [`academic-homepage`](https://github.com/luost26/academic-homepage) by [Shitong Luo](https://luost.me/), with modifications by [Yiqian Wu](https://onethousandwu.com).
+This repository is a customized version of [`academic-homepage`](https://github.com/luost26/academic-homepage) by [Shitong Luo](https://luost.me/), with modifications by [Yiqian Wu](https://onethousandwu.com).
 
-**If you fork or use this repository, please keep the footer attribution crediting both [Yiqian Wu](https://onethousandwu.com) and [Shitong Luo](https://luost.me/) visible on your site.** This project is MIT-licensed; when redistributing, retain the `LICENSE` file and copyright notice. You can update `footer_text` in `_data/display.yml` to add your own name while keeping both original authors credited.
+This project is MIT-licensed. When redistributing this repository or substantial portions of it, please retain the `LICENSE` file and the original copyright notice, as required by the MIT License.
+
+If you fork or use this customized version, please keep the footer attribution crediting both [Yiqian Wu](https://onethousandwu.com) and [Shitong Luo](https://luost.me/) visible on your site. You can update `footer_text` in `_data/display.yml` to add your own name while keeping both original authors credited.
 
 Example footer text:
+
 ```yaml
 footer_text: >-
   Based on <a href="https://github.com/luost26/academic-homepage">academic-homepage</a>
