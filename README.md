@@ -14,7 +14,7 @@ A GitHub Pages (Jekyll) template for personal academic website. Click [here](htt
 
 This repository is a customized fork of [`academic-homepage`](https://github.com/luost26/academic-homepage) by [Shitong Luo](https://luost.me/), with modifications by [Yiqian Wu](https://onethousandwu.com).
 
-**If you fork or use this repository, you must keep the footer attribution crediting both [Yiqian Wu](https://onethousandwu.com) and [Shitong Luo](https://luost.me/) visible on your site.** Removing the credits violates the spirit of open-source attribution and is not permitted. Please update the `footer_text` in `_data/display.yml` to include your own name while keeping both original authors credited.
+**If you fork or use this repository, please keep the footer attribution crediting both [Yiqian Wu](https://onethousandwu.com) and [Shitong Luo](https://luost.me/) visible on your site.** This project is MIT-licensed; when redistributing, retain the `LICENSE` file and copyright notice. You can update `footer_text` in `_data/display.yml` to add your own name while keeping both original authors credited.
 
 Example footer text:
 ```yaml
